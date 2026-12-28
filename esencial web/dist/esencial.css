@@ -75,6 +75,18 @@ p{text-wrap:pretty}
 .acciones .enlace-guia,.como,.sigue,.mas-info{color:var(--acento)}
 .acciones .enlace-abrir{color:#454b55;font-weight:650}
 .divisor{background:#d9dce1;width:1px;height:.95rem;flex-shrink:0}
+.apoyo{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;
+  max-width:83.25rem;margin:clamp(2rem,4vw,4rem) auto 0;padding-top:clamp(1.3rem,3vw,2rem);
+  border-top:1px solid var(--regla)
+}
+.apoyo h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.apoyo p{margin-top:.45rem;color:var(--muted)}
+.apoyo-bizum p{font-size:.9rem}
+.apoyo-datos{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .85rem}
+.apoyo-datos img{display:block;width:4.25rem;height:auto}
+.apoyo-numero{font-size:1.15rem;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.apoyo-datos .boton{min-height:2.75rem;padding-inline:.95rem;font-size:.92rem}
 .identidad{gap:.47em;font-weight:800;letter-spacing:-.046em;line-height:1.18}
 .simbolo-app{flex:none;color:var(--acento);width:1.26em;height:1.3em;display:inline-flex;align-items:center;justify-content:center}
 .simbolo-app svg{height:100%;width:100%}
@@ -245,6 +257,7 @@ dialog button{
 @media (max-width:54.99rem){
   :root{--pad:clamp(1.15rem,5.25vw,2.75rem)}
   .apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.45rem 1.75rem;max-width:36rem}
+  .apoyo{max-width:36rem}
   .muestra{max-width:min(13.45rem,36vw)}
   .producto h2{font-size:clamp(1.05rem,3.4vw,1.36rem);margin-top:1rem}
   .acciones{gap:.84rem;margin-top:.1rem}

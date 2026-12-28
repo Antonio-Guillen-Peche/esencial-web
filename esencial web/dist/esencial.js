@@ -18,24 +18,29 @@ if (visor && ampliar && typeof visor.showModal === 'function') {
   });
 }
 
-const copiar = document.querySelector('.copiar');
-if (copiar && navigator.clipboard?.writeText) {
+const botonesCopiar = document.querySelectorAll('.copiar, [data-copiar-numero]');
+if (botonesCopiar.length && navigator.clipboard?.writeText) {
   const aviso = document.createElement('span');
   aviso.setAttribute('role','status');
   aviso.className = 'aviso';
   document.body.append(aviso);
-  copiar.hidden = false;
   let tiempo;
-  copiar.addEventListener('click', async () => {
-    clearTimeout(tiempo);
-    try {
-      await navigator.clipboard.writeText(location.origin + location.pathname);
-      aviso.textContent = 'Enlace copiado';
-    } catch {
-      aviso.textContent = 'Copia el enlace desde la barra del navegador.';
-    }
-    tiempo = setTimeout(() => { aviso.textContent = ''; }, 2500);
-  });
+  for (const boton of botonesCopiar) {
+    const numero = boton.dataset.copiarNumero;
+    boton.hidden = false;
+    boton.addEventListener('click', async () => {
+      clearTimeout(tiempo);
+      try {
+        await navigator.clipboard.writeText(numero ?? (location.origin + location.pathname));
+        aviso.textContent = numero ? 'Número copiado' : 'Enlace copiado';
+      } catch {
+        aviso.textContent = numero
+          ? 'Puedes copiar el número seleccionándolo.'
+          : 'Copia el enlace desde la barra del navegador.';
+      }
+      tiempo = setTimeout(() => { aviso.textContent = ''; }, 2500);
+    });
+  }
 }
 
 const campo = document.getElementById('buscar');
