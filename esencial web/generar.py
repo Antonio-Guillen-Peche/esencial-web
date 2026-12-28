@@ -10,6 +10,7 @@ WEB = BASE / 'dist'
 APPS = json.loads((BASE / 'contenido.json').read_text(encoding="utf-8"))
 MARCA = 'Godworker'
 LOGOTIPO = '/recursos/godworker.svg'
+LOGOTIPO_BIZUM = '/recursos/bizum.svg'
 ICONO_PESTANA = 'favicon.ico'
 ICONO_INICIO = 'apple-touch-icon.png'
 APPLE = 'https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios'
@@ -109,6 +110,7 @@ def filas(app, actual=None, buscar=False):
 
 def inicio():
     resumen='Encuentra misa, sigue las lecturas y ten a mano la Biblia y tus oraciones.'
+    numero_bizum = '687 492 272'
     bloques=[]
     for app, a in APPS.items():
         name=a['nombre']
@@ -119,7 +121,22 @@ def inicio():
         <span class="divisor"></span>{abrir(app,'Abrir','enlace-abrir')}</div></article>''')
     pagina('/','Tiempo para Dios', resumen, f'''<main id="contenido">
     <div class="intro"><h1>Tiempo <span>para Dios{PUNTO}</span></h1><p>{resumen}</p></div>
-    <div class="apps">{"".join(bloques)}</div></main>''','portada')
+    <div class="apps">{"".join(bloques)}</div>
+    <section class="apoyo" id="apoyar" aria-labelledby="titulo-apoyo">
+      <div>
+        <h2 id="titulo-apoyo">Apoyar las apps</h2>
+        <p>Tu aportación voluntaria ayuda a mantener las apps y a seguir creando proyectos.</p>
+      </div>
+      <div class="apoyo-bizum">
+        <div class="apoyo-datos">
+          <img src="{LOGOTIPO_BIZUM}" alt="Bizum" width="760" height="226">
+          <strong class="apoyo-numero">{numero_bizum}</strong>
+          <button type="button" class="boton" data-copiar-numero="{numero_bizum.replace(' ', '')}" hidden>Copiar número</button>
+        </div>
+        <p>En la app de tu banco, abre Bizum y elige «Enviar dinero».</p>
+      </div>
+    </section>
+    </main>''','portada')
 
 def indice():
     grupos=[]
