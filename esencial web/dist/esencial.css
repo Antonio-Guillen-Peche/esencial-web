@@ -20,7 +20,7 @@
 .oraciones{--acento:#165cb5; --suave:#e9f2ff; --ratio:80/88}
 .pregunta{--acento:#85610f; --suave:#faf1dc; --ratio:60/58}
 .oracion-mental{--acento:#1c5a60; --suave:#e6f0f2; --ratio:36/60}
-.misas-cerca,.busca-misa{--acento:#0b6b70; --suave:#e7f6f5; --ratio:1}
+.busca-misa{--acento:#0b6b70; --suave:#e7f6f5; --ratio:1}
 *,*::before,*::after{box-sizing:border-box}
 body,h1,h2,p,figure,ol,ul,button{padding:0;margin:0}
 [hidden],.corto{display:none!important}
@@ -66,7 +66,7 @@ p{text-wrap:pretty}
 .portada .intro h1 span{white-space:nowrap}
 .portada .intro{padding-block:clamp(.9rem,3.3svh,2.6rem) clamp(2rem,5.2svh,3.65rem)}
 .portada .intro p{margin-top:clamp(.6rem,1.57svh,1rem)}
-.apps{--columnas:4;--hueco:3.3vw;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(2.6rem,5.5svh,4rem) var(--hueco);max-width:76rem;margin-inline:auto}
+.apps{--columnas:3;--hueco:3.3vw;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(2.6rem,5.5svh,4rem) var(--hueco);max-width:62rem;margin-inline:auto}
 .producto{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;width:calc((100% - var(--hueco)*(var(--columnas) - 1))/var(--columnas))}
 .muestra{display:block;width:100%;max-width:clamp(10.3rem,calc(31svh - 3.9rem),16.6rem)}
 .pantalla{display:block;width:100%;height:auto;border-radius:8.5% / 3.93%;border:0;background:none;box-shadow:none}
@@ -114,7 +114,7 @@ p{text-wrap:pretty}
 .busqueda input::placeholder{color:#596170}
 .busqueda button{justify-content:center;min-width:2.7rem;height:2.7rem;font-size:1.18rem}
 .estado{margin-top:.45rem;min-height:1.5rem;color:var(--muted);font-size:.95rem}
-.grupos,.elegir{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.6rem,2.6vw,2.8rem)}
+.grupos,.elegir{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,2.6vw,2.8rem)}
 .grupos.filtrada{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));max-width:100%}
 .grupo:only-child{width:100%}
 .grupo h2,.elegir .identidad{font-size:clamp(1.16rem,1.63vw,1.55rem)}

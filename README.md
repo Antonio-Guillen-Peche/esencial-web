@@ -1,6 +1,6 @@
 # Godworker
 
-Guías de uso de Misal Romano, Sagrada Biblia, Pregunta a la Biblia, Libro de oraciones, Oración mental, Busca Misa y Misas Cerca.
+Guías de uso de Misal Romano, Sagrada Biblia, Pregunta a la Biblia, Libro de oraciones, Oración mental y Busca Misa.
 
 El directorio [esencial web](esencial%20web/) contiene el código de la web, los textos editables y las capturas. La generación escribe las páginas en [dist](esencial%20web/dist/).
 
