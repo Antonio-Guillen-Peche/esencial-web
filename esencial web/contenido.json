@@ -16,10 +16,10 @@
           ],
           [
             "Decide por dónde entrar",
-            "Pulsa «Seguir la Santa Misa» para empezar por los ritos iniciales. Para preparar solo una lectura, toca su título. Los auriculares abren la escucha de las lecturas."
+            "Pulsa «Seguir la Santa Misa» para empezar por los ritos iniciales. Para preparar solo una lectura, toca su título. Los auriculares leen las lecturas en voz alta."
           ]
         ],
-        "consejo": "Si preparas el domingo, abre «Calendario» y elige la fecha. Revisa qué lecturas están ya disponibles.",
+        "consejo": "La víspera de una solemnidad o de un día de precepto, «Hoy» te avisa, te dice si vale la misa de esa tarde y te lleva a las lecturas del día siguiente.",
         "alternativa": "La Misa de hoy y la lista de lecturas bajo la semana seleccionada"
       },
       {
@@ -70,7 +70,7 @@
             "Toca «Aleluya» cuando aparezca o baja hasta antes del Evangelio. En Cuaresma se utiliza otra aclamación. «Escuchar desde aquí» inicia la voz en el bloque elegido."
           ]
         ],
-        "consejo": "Si falta un texto, revisa la fecha y pulsa «Volver a cargar las lecturas». Comprueba también «Aleluya y secuencia» en Ajustes.",
+        "consejo": "Si falta un texto, revisa la fecha y comprueba que tienes conexión. En Ajustes, «Actualizar todo» vuelve a pedir el calendario, las lecturas y el Aleluya.",
         "alternativa": "En la fila de lecturas, el Aleluya aparece entre Segunda lectura y Evangelio"
       },
       {
@@ -152,11 +152,28 @@
           ],
           [
             "Compara la celebración",
-            "Abre, por ejemplo, Adviento y elige el domingo que te interese. Vuelve a la lista y cambia de ciclo para consultar las referencias de esa misma celebración."
+            "Abre, por ejemplo, Navidad y elige la misa que te interese. Vuelve a la lista y cambia de ciclo para consultar los textos de esa misma celebración."
           ]
         ],
-        "consejo": "Esta selección solo afecta a la consulta. La Misa de «Hoy» conserva el ciclo de la fecha elegida.",
-        "alternativa": "Selector de ciclo y tiempos litúrgicos"
+        "consejo": "El ciclo que elijas solo afecta a la consulta. La Misa de «Hoy» conserva el ciclo de la fecha.",
+        "alternativa": "Selector de ciclo y celebraciones de Navidad"
+      },
+      {
+        "ruta": "bodas-funerales-y-votivas",
+        "titulo": "Bodas, funerales y votivas",
+        "encabezado": "Abre una misa para una ocasión especial",
+        "pasos": [
+          [
+            "Elige el grupo",
+            "En «Misal», toca «Bodas, funerales y votivas». Encontrarás sacramentos y misas rituales, funerales y difuntos, misas votivas, por diversas necesidades, comunes de los santos y misas de la vigilia."
+          ],
+          [
+            "Busca la celebración",
+            "Despliega un grupo o escribe en «Buscar celebración». Al abrir una misa tienes sus lecturas, antífonas y oraciones."
+          ]
+        ],
+        "consejo": "Cuando una celebración admite varias lecturas, pregunta al sacerdote o a la familia cuáles se van a proclamar.",
+        "alternativa": "Grupos de misas rituales, de difuntos, votivas y por diversas necesidades"
       },
       {
         "ruta": "guardados",
@@ -194,20 +211,20 @@
       },
       {
         "ruta": "ajustes",
-        "titulo": "Fuentes y actualizaciones",
-        "encabezado": "Elige los textos que quieres ver",
+        "titulo": "Textos sin conexión",
+        "encabezado": "Lleva el Misal entero en el teléfono",
         "pasos": [
           [
-            "Configura la Misa",
-            "En Ajustes, selecciona «Misa de cada día» o «Ciudad Redonda» para las lecturas. Activa «Propio de la misa» para ver las antífonas y oraciones del día cuando estén disponibles."
+            "Guarda los textos",
+            "La primera vez, el Misal te pregunta si quieres descargar las lecturas, las antífonas y las oraciones de todos los ciclos. También puedes hacerlo en Ajustes, con «Guardar en el dispositivo»."
           ],
           [
-            "Pon al día el contenido",
-            "En «Actualizaciones», revisa por separado el calendario, las lecturas y «Aleluya y secuencia». Pulsa la fila correspondiente o utiliza «Actualizar todo» con conexión."
+            "Haz una copia en un archivo",
+            "En «Copia en un archivo» guardas los textos fuera de la app, por ejemplo en iCloud. En otro dispositivo, «Cargar desde un archivo» los recupera sin descargarlos de nuevo."
           ]
         ],
-        "consejo": "En «Menús emergentes» puedes desactivar el desenfoque. Al abrir una ventana, el fondo se oscurecerá.",
-        "alternativa": "Ajustes de lecturas, fuentes y actualizaciones"
+        "consejo": "La descarga tarda unos minutos y es mejor hacerla con wifi. Mientras tanto puedes seguir usando el Misal.",
+        "alternativa": "Ajustes del Misal con la descarga de los textos y la copia en un archivo"
       },
       {
         "ruta": "copias-de-seguridad",
@@ -240,7 +257,7 @@
             "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
           ]
         ],
-        "consejo": "Tras la descarga inicial puedes consultar el Ordinario, los prefacios, las plegarias y las lecturas ya guardadas. El propio del día requiere conexión.",
+        "consejo": "Tras la primera descarga puedes consultar sin cobertura el Ordinario, los prefacios y las plegarias. Para el resto de textos, guárdalos antes en Ajustes.",
         "alternativa": "Información del Misal sobre instalación y textos sin conexión"
       }
     ]
@@ -258,7 +275,7 @@
         "pasos": [
           [
             "Si acabas de llegar",
-            "La tarjeta principal propone una lectura. Comprueba el libro, el capítulo y el versículo. Toca «Empezar a leer» para abrir el texto o los auriculares para escucharlo."
+            "La portada propone una lectura. Comprueba el libro, el capítulo y el versículo. Toca «Empezar a leer» para abrir el texto o los auriculares para escucharlo."
           ],
           [
             "Si ya habías empezado",
@@ -282,8 +299,8 @@
             "En la escena, pulsa «Escuchar el pasaje» para oír la selección. Al final, «Leer el capítulo completo» muestra qué sucede antes y después de esos versículos."
           ]
         ],
-        "consejo": "En «La Visitación» puedes leer primero Lc 1, 39-45 y continuar después con el cántico de María en el capítulo completo.",
-        "alternativa": "La Visitación con la cita de Lucas y la opción de escuchar el pasaje"
+        "consejo": "En «La Anunciación» puedes leer primero Lc 1, 26-38 y seguir después con la visita de María a Isabel en el capítulo completo.",
+        "alternativa": "La Anunciación con la cita de Lucas y la opción de escuchar el pasaje"
       },
       {
         "ruta": "libros-y-capitulos",
@@ -296,7 +313,7 @@
           ],
           [
             "Abre un capítulo",
-            "Toca el nombre del libro y selecciona un número en la cuadrícula. Dentro del texto, los números pequeños indican los versículos. Al final puedes pasar al capítulo siguiente."
+            "Toca el nombre del libro y elige un número. Antes de los capítulos tienes la «Introducción», que explica el libro. En cada capítulo, «Ir a un versículo» te lleva al número que buscas."
           ]
         ],
         "consejo": "Para leer el Evangelio de Lucas desde el principio, toca «Nuevo», busca «Evangelios», elige «Lucas» y pulsa el 1.",
@@ -313,11 +330,11 @@
           ],
           [
             "Cuando recuerdas una frase",
-            "Escribe una palabra distintiva, como «misericordia». Revisa las coincidencias con su referencia y toca la que buscas. También puedes buscar el nombre de un libro."
+            "Escribe unas palabras, como «hijo pródigo», con tildes o sin ellas. Primero salen las coincidencias exactas y después las variantes. También encuentra relatos y libros por su nombre."
           ]
         ],
         "consejo": "Si no encuentra la cita, comprueba los números. El capítulo va delante de la coma y los versículos van detrás.",
-        "alternativa": "Búsqueda de citas, libros y palabras en la Biblia"
+        "alternativa": "Resultados de «hijo pródigo», con las coincidencias exactas primero"
       },
       {
         "ruta": "lectura",
@@ -342,16 +359,16 @@
         "encabezado": "Subraya un texto o compártelo",
         "pasos": [
           [
-            "Delimita el pasaje",
-            "Toca el primer versículo. En los selectores de la ventana indica dónde empieza y dónde termina la selección. Relee la vista previa para comprobar que está completa."
+            "Subraya al momento",
+            "Mantén pulsado el texto, ajusta la selección y elige un color. Puedes subrayar una sola palabra o varios versículos."
           ],
           [
-            "Elige una acción",
-            "Pulsa «Guardar» o escoge un color para subrayar. «Compartir» abre las opciones disponibles en tu dispositivo. Para deshacer el color, usa «Quitar subrayado»."
+            "Abre el versículo",
+            "Toca un versículo para ver sus acciones. Con «Desde» y «Hasta» amplías el pasaje. Después puedes subrayarlo, escucharlo, guardarlo, compartirlo o añadirle una nota."
           ]
         ],
         "consejo": "Puedes reservar el verde para la esperanza y el oro para la acción de gracias. Después podrás buscar por colores en Guardados.",
-        "alternativa": "Acciones para guardar, subrayar o compartir el pasaje"
+        "alternativa": "Acciones de un versículo con los cinco colores para subrayar"
       },
       {
         "ruta": "notas",
@@ -360,7 +377,7 @@
         "pasos": [
           [
             "Deja tu nota",
-            "Toca el versículo, elige el tramo y pulsa «Añadir nota». Escribe una idea o una pregunta y toca «Guardar nota». La referencia queda unida al texto que has seleccionado."
+            "Toca el versículo y pulsa «Añadir nota». Escribe una idea o una pregunta y toca «Guardar nota». La referencia queda unida al texto que has elegido."
           ],
           [
             "Recupérala",
@@ -368,7 +385,24 @@
           ]
         ],
         "consejo": "Una nota en Lucas 1, 39 podría ser «¿A quién puedo ir a ver hoy?». Al volver a ella tendrás el pasaje a mano.",
-        "alternativa": "Secciones de Guardados con notas, pasajes y colores"
+        "alternativa": "Guardados con los cuadernos, los pasajes, los colores y las notas"
+      },
+      {
+        "ruta": "cuadernos",
+        "titulo": "Cuadernos",
+        "encabezado": "Reúne pasajes en un cuaderno",
+        "pasos": [
+          [
+            "Crea un cuaderno",
+            "Toca un versículo y elige «Añadir al cuaderno». Escribe un nombre para el cuaderno nuevo o selecciona uno que ya tengas. El pasaje se guarda con su nota."
+          ],
+          [
+            "Ordénalo y llévatelo",
+            "En «Guardados», abre «Cuadernos». Dentro puedes editar las notas, quitar pasajes y cambiar su orden. «Descargar PDF» prepara un documento para imprimir o enviar."
+          ]
+        ],
+        "consejo": "Un cuaderno puede servir para preparar un retiro, una charla o las lecturas de una celebración.",
+        "alternativa": "Cuaderno con un pasaje de san Lucas, su nota y el botón para descargar el PDF"
       },
       {
         "ruta": "jesus-me-habla",
@@ -428,14 +462,14 @@
         "pasos": [
           [
             "Según la hora",
-            "En «Ajustes», busca «Portada». Con «Según la hora del día» la propuesta varía. Al desactivarlo, la sugerencia ordinaria será la llamada de Simón y Andrés."
+            "En «Ajustes», abre «Portada». Con «Según la hora del día» la propuesta varía. Al desactivarlo, la lectura sugerida será la llamada de Simón y Andrés."
           ],
           [
             "Fechas especiales",
             "Activa «Pasajes especiales» y elige qué tiempos o solemnidades quieres destacar. En esas fechas la escena sustituye a la sugerencia habitual."
           ]
         ],
-        "consejo": "En este mismo menú puedes buscar actualizaciones o desactivar el desenfoque de las ventanas emergentes.",
+        "consejo": "Las fechas siguen el calendario de España. Si desactivas un tiempo litúrgico, ese día verás la sugerencia habitual.",
         "alternativa": "Preferencias de la lectura sugerida en la portada"
       },
       {
@@ -471,6 +505,133 @@
         ],
         "consejo": "Espera a que termine la descarga inicial de los libros antes de leer sin conexión. La voz disponible depende del dispositivo.",
         "alternativa": "La portada permite continuar la lectura del capítulo guardado"
+      }
+    ]
+  },
+  "pregunta": {
+    "nombre": "Pregunta a la Biblia",
+    "resumen": "Cuenta lo que te pasa, un relato que recuerdas o una cita, y encuentra los pasajes.",
+    "url": "https://antonio-guillen-peche.github.io/Biblia/pregunta/",
+    "simbolo": "<svg viewBox=\"2 3 60 58\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 7C17 7 6 16.5 6 28.5c0 7.2 4 13.4 10.2 17.3L14 57l12.5-7.2c1.8.3 3.6.4 5.5.4 15 0 26-9.5 26-21.7S47 7 32 7Z\" stroke-width=\"5.4\"/><path d=\"M32 23c-3.4-2.6-7.3-3.4-11.5-3.3v15.6c4.2-.1 8.1.7 11.5 3.3 3.4-2.6 7.3-3.4 11.5-3.3V19.7c-4.2-.1-8.1.7-11.5 3.3Zm0 0v15.3\" stroke=\"#c48a1f\" stroke-width=\"4.2\"/></svg>",
+    "apartados": [
+      {
+        "ruta": "inicio",
+        "titulo": "Inicio",
+        "encabezado": "Empieza con una pregunta",
+        "pasos": [
+          [
+            "Escribe con tus palabras",
+            "En el recuadro puedes contar lo que te pasa, describir un relato o poner una cita. Mientras escribes aparecen temas, relatos y personajes: toca el que buscas."
+          ],
+          [
+            "Aprovecha las propuestas",
+            "Debajo tienes ejemplos y tus últimas preguntas. «Para hoy» te ofrece cada día un tema con un pasaje. «Ver más» abre los demás."
+          ]
+        ],
+        "consejo": "Si buscas una cita, escríbela como «Jn 3,16». La app abre el versículo directamente.",
+        "alternativa": "Recuadro para preguntar, ejemplos y el pasaje propuesto para hoy"
+      },
+      {
+        "ruta": "preguntar",
+        "titulo": "Resultados",
+        "encabezado": "Encuentra pasajes para lo que vives",
+        "pasos": [
+          [
+            "Lee la respuesta",
+            "Si escribes «me cuesta perdonar», verás el tema y sus pasajes de la Biblia. «Leer entero» despliega el texto y «Ver lo que va antes y después» añade el contexto."
+          ],
+          [
+            "Prueba otro camino",
+            "Al final, «¿Buscabas otra cosa?» propone temas cercanos y «Otros pasajes que se parecen» amplía la búsqueda. También puedes cambiar la pregunta en el mismo recuadro."
+          ]
+        ],
+        "consejo": "Si recuerdas una frase literal, escribe varias palabras seguidas y la app buscará dónde está escrita.",
+        "alternativa": "Pasajes de la Biblia para la pregunta «me cuesta perdonar»"
+      },
+      {
+        "ruta": "leer",
+        "titulo": "Leer el capítulo",
+        "encabezado": "Lee el pasaje en su lugar",
+        "pasos": [
+          [
+            "Abre el capítulo",
+            "En cualquier pasaje, toca «Leer el capítulo». Se abre el texto completo con los versículos elegidos marcados."
+          ],
+          [
+            "Sigue leyendo",
+            "Al final puedes pasar al capítulo anterior o al siguiente. La flecha de arriba te devuelve a los resultados, en el mismo punto."
+          ]
+        ],
+        "consejo": "Antes de quedarte con una frase, lee lo que va delante y detrás.",
+        "alternativa": "Capítulo 18 de san Mateo con el pasaje elegido marcado"
+      },
+      {
+        "ruta": "explorar",
+        "titulo": "Explorar",
+        "encabezado": "Busca sin escribir",
+        "pasos": [
+          [
+            "Elige la lista",
+            "En «Explorar» tienes Temas, Relatos y Personajes. Los temas están agrupados: cómo me siento, enfermedad y duelo, familia y amigos, trabajo y vida diaria, entre otros."
+          ],
+          [
+            "Abre una ficha",
+            "Cada ficha reúne sus pasajes. «Sigue por aquí» te lleva a otras relacionadas."
+          ]
+        ],
+        "consejo": "En «Lecturas para cada ocasión» encontrarás pasajes para una boda, un bautizo o un funeral.",
+        "alternativa": "Temas agrupados en Explorar"
+      },
+      {
+        "ruta": "guardados",
+        "titulo": "Guardados y compartir",
+        "encabezado": "Conserva los pasajes que te ayudan",
+        "pasos": [
+          [
+            "Guarda",
+            "Toca el marcador de un pasaje. Lo encontrarás en «Guardados», con la cita y el comienzo del texto. La cruz lo quita de la lista."
+          ],
+          [
+            "Comparte",
+            "El botón de compartir envía el texto con su cita por la app que elijas. También puedes compartir un capítulo entero."
+          ]
+        ],
+        "consejo": "Lo que guardas aquí se queda en este dispositivo y va aparte de los Guardados de Sagrada Biblia.",
+        "alternativa": "Tres pasajes guardados con su cita"
+      },
+      {
+        "ruta": "buscador-completo",
+        "titulo": "Buscador completo",
+        "encabezado": "Haz que te entienda mejor",
+        "pasos": [
+          [
+            "Descárgalo una vez",
+            "En «Ajustes», abre «Buscador completo» y pulsa «Descargar». Ocupa 58 MB y es mejor hacerlo con wifi. Puedes seguir usando la app mientras baja."
+          ],
+          [
+            "Úsalo sin conexión",
+            "Con él entiende mejor las frases dichas con tus palabras. Funciona en tu dispositivo, también sin conexión."
+          ]
+        ],
+        "consejo": "Sin descargarlo también puedes preguntar: busca por las palabras que escribes.",
+        "alternativa": "Ventana para descargar el buscador completo"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación y ajustes",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre la aplicación en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "En «Ajustes» puedes cambiar la letra y el fondo y buscar actualizaciones. Después de la primera apertura, la app funciona sin conexión.",
+        "alternativa": "Ajustes de Pregunta a la Biblia"
       }
     ]
   },
@@ -722,7 +883,7 @@
   },
   "oracion-mental": {
     "nombre": "Oración mental",
-    "resumen": "Elige una meditación, reserva un rato de silencio y escribe lo que quieras recordar.",
+    "resumen": "Elige una meditación según el tiempo que tengas, reserva un rato de silencio y escribe lo que quieras recordar.",
     "url": "https://antonio-guillen-peche.github.io/OracionesMovil/v2/mental/",
     "simbolo": "<svg class=\"vela\" viewBox=\"14 2 36 60\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M32 3.5c-4.6 5.9-5.9 10.5-3.3 14.4 1.4 2 5.2 2 6.6 0 2.6-3.9 1.3-8.5-3.3-14.4Z\" fill=\"#c99a3e\"></path><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 19.5v4\" stroke-width=\"3\"></path><rect x=\"22.8\" y=\"25\" width=\"18.4\" height=\"29\" rx=\"4\" stroke-width=\"5.4\"></rect><path d=\"M16.4 59.3h31.2\" stroke-width=\"5.4\"></path></g></svg>",
     "apartados": [
@@ -732,16 +893,16 @@
         "encabezado": "Elige una meditación para hoy",
         "pasos": [
           [
-            "Compara las propuestas",
-            "En «Hoy» verás los audios disponibles para la fecha. Bajo cada título figura su duración. Elige entre las meditaciones publicadas por 10 minutos con Jesús y D. José Brage."
+            "Elige según tu tiempo",
+            "«Hoy» separa las meditaciones de menos y de más de 20 minutos. Bajo cada título ves su duración. Vienen de cuatro canales: 10 minutos con Jesús, D. José Brage, Palabra de Vida y Rezar Hoy."
           ],
           [
             "Empieza a escuchar",
-            "Toca la meditación que te interese. Si quieres guardarla para después, pulsa el corazón. El botón circular de actualización vuelve a consultar los canales."
+            "Toca la meditación que te interese. Si quieres guardarla para después, pulsa el corazón. El botón de las flechas vuelve a consultar los canales."
           ]
         ],
         "consejo": "Cada canal publica a su ritmo. Si todavía no hay audio para hoy, abre un día anterior o una meditación especial.",
-        "alternativa": "Dos meditaciones del día y acceso a las colecciones especiales"
+        "alternativa": "Meditaciones del día ordenadas por duración"
       },
       {
         "ruta": "calendario",
@@ -771,7 +932,7 @@
           ],
           [
             "Acota el resultado",
-            "Selecciona «Todos», uno de los dos canales diarios o «Especiales». El calendario permite filtrar los audios diarios por fecha. Quita la fecha para volver a ampliar la lista."
+            "Selecciona «Todos», uno de los cuatro canales diarios o «Especiales». El calendario permite filtrar los audios diarios por fecha. Quita la fecha para volver a ampliar la lista."
           ]
         ],
         "consejo": "Si no aparece el audio, empieza con una sola palabra y selecciona «Todos». Después puedes añadir otro término.",
@@ -784,7 +945,7 @@
         "pasos": [
           [
             "Abre las colecciones",
-            "En «Hoy», pulsa «Meditaciones especiales». Verás los canales diarios y las series de Los domingos de san José, Navidad, Adviento, Semana Santa y Pascua."
+            "En «Hoy», pulsa «Meditaciones especiales». Verás los cuatro canales diarios y las series de Los domingos de san José, Navidad, Adviento, Semana Santa y Pascua."
           ],
           [
             "Elige una serie",
@@ -801,15 +962,15 @@
         "pasos": [
           [
             "Controla la escucha",
-            "Pulsa el botón central para pausar o continuar. Los controles de 15 segundos sirven para repetir una idea o avanzar. Desliza el dedo sobre la onda para ir a otro punto."
+            "El círculo muestra el tiempo que queda. Pulsa «Pausar» o «Terminar». Los botones de 15 segundos sirven para repetir una idea o avanzar, y puedes mover el punto del círculo para ir a otro momento."
           ],
           [
             "Sigue usando la app",
-            "Minimiza el reproductor para consultar otras pantallas. Toca la barra de audio para abrirlo de nuevo. La cruz cierra el audio. «A continuación» muestra otra meditación."
+            "Pulsa la flecha de arriba para seguir con otras pantallas mientras escuchas. Toca la barra de audio para volver al reproductor y la cruz para cerrarlo. «A continuación» propone otra meditación."
           ]
         ],
         "consejo": "Busca «Seguir escuchando» en Ajustes si quieres recuperar una meditación que dejaste a medias.",
-        "alternativa": "Reproductor con duración, pausa y controles de avance y retroceso"
+        "alternativa": "Reproductor con el círculo del tiempo y los botones Pausar y Terminar"
       },
       {
         "ruta": "velocidad",
@@ -835,7 +996,7 @@
         "pasos": [
           [
             "Elige la duración",
-            "En «Hoy», toca el reloj de la esquina superior izquierda. También puedes abrir «Temporizador» desde el reproductor. Selecciona 10, 15, 20, 30, 45 o 60 minutos."
+            "En «Hoy», toca el reloj de la barra superior. También puedes abrir «Temporizador» desde el reproductor. Selecciona 10, 15, 20, 30, 45 o 60 minutos."
           ],
           [
             "Inicia la oración",
@@ -903,7 +1064,7 @@
         "pasos": [
           [
             "Encuentra Ajustes",
-            "En «Hoy», baja hasta «Ajustes». Puedes buscar actualizaciones, cambiar la respuesta rápida de los botones y elegir si el fondo se desenfoca o se oscurece al abrir una ventana."
+            "En «Hoy», toca «Ajustes», junto a «Calendario». Puedes buscar actualizaciones, cambiar la respuesta rápida de los botones y elegir si el fondo se desenfoca o se oscurece al abrir una ventana."
           ],
           [
             "Abre la biblioteca",
@@ -949,6 +1110,116 @@
       }
     ]
   },
+  "busca-misa": {
+    "nombre": "Busca Misa",
+    "resumen": "Encuentra la próxima misa a la que llegas, estés donde estés, y también confesiones y adoración.",
+    "url": "https://antonio-guillen-peche.github.io/busca-misa/",
+    "simbolo": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 23.5s8.5-7.3 8.5-13.9a8.5 8.5 0 0 0-17 0C3.5 16.2 12 23.5 12 23.5Z\"/><circle cx=\"12\" cy=\"6.1\" r=\"2.1\" fill=\"#e9ae3f\"/><path fill=\"#fff\" d=\"M7.6 9.2h8.8c0 2.6-1.4 4.2-3.5 4.6v1.7h2v1.4H9.1v-1.4h2v-1.7c-2.1-.4-3.5-2-3.5-4.6Z\"/></svg>",
+    "apartados": [
+      {
+        "ruta": "cerca",
+        "titulo": "Cerca de ti",
+        "encabezado": "Mira a qué misa llegas",
+        "pasos": [
+          [
+            "Busca desde donde estás",
+            "Toca «Buscar cerca de mí» y permite usar tu ubicación. Verás la próxima misa, cuánto falta y a qué distancia está. «Cómo llegar» abre la ruta."
+          ],
+          [
+            "Cumple el precepto",
+            "La víspera de un domingo o de un día de precepto, una tarjeta te indica la primera misa de la tarde que ya vale para cumplirlo."
+          ]
+        ],
+        "consejo": "En «Mapa» ves las iglesias de la zona con su próxima hora.",
+        "alternativa": "Próxima misa cerca y la que cumple el precepto del domingo"
+      },
+      {
+        "ruta": "dias",
+        "titulo": "Días, confesiones y adoración",
+        "encabezado": "Prepara la misa de otro día",
+        "pasos": [
+          [
+            "Cambia de día",
+            "Toca un día de la semana para ver sus horarios. «Ver por hora» ordena por hora y «Ver más cercanas», por distancia."
+          ],
+          [
+            "Cambia lo que buscas",
+            "Arriba puedes pasar de «Misas» a «Confesiones» o «Adoración». Verás las iglesias que tienen ese horario publicado."
+          ]
+        ],
+        "consejo": "En las fiestas, confirma la hora antes de ir: muchas parroquias la cambian.",
+        "alternativa": "Misas del domingo ordenadas por hora"
+      },
+      {
+        "ruta": "ficha",
+        "titulo": "Ficha de una iglesia",
+        "encabezado": "Consulta la semana de una parroquia",
+        "pasos": [
+          [
+            "Revisa el horario",
+            "Al tocar una iglesia verás las misas de los próximos siete días, cuándo se revisó el horario y el texto tal como está publicado."
+          ],
+          [
+            "Asegúrate y organízate",
+            "Desde la ficha puedes llamar, abrir la web de la parroquia o compartirla. Toca una hora para añadirla a tu calendario."
+          ]
+        ],
+        "consejo": "Si sabes el horario correcto, usa «Apuntar el horario». El tuyo manda sobre los demás en este móvil.",
+        "alternativa": "Misas de la semana en la Parroquia San Juan Pablo II"
+      },
+      {
+        "ruta": "buscar",
+        "titulo": "Buscar en otro lugar",
+        "encabezado": "Encuentra misa cuando viajas",
+        "pasos": [
+          [
+            "Escribe el lugar",
+            "Toca la lupa y escribe un pueblo, una ciudad, una calle o el nombre de una iglesia, de España o de cualquier otro país."
+          ],
+          [
+            "Elige el resultado",
+            "Selecciona el lugar y la app buscará las iglesias de alrededor. Para volver a tu zona, toca el botón de ubicación."
+          ]
+        ],
+        "consejo": "Si hay varios lugares con el mismo nombre, añade la provincia o el país.",
+        "alternativa": "Búsqueda de Cubas de la Sagra"
+      },
+      {
+        "ruta": "guardadas",
+        "titulo": "Guardadas",
+        "encabezado": "Ten a mano tus iglesias",
+        "pasos": [
+          [
+            "Guarda una iglesia",
+            "En su ficha, toca el marcador. La encontrarás en «Guardadas» con su próxima misa."
+          ],
+          [
+            "Consúltalas sin conexión",
+            "Tus iglesias guardadas y la última búsqueda se ven también sin internet. Para buscar en otro sitio hace falta conexión."
+          ]
+        ],
+        "consejo": "Guarda la parroquia de tu pueblo y la de las vacaciones para compararlas de un vistazo.",
+        "alternativa": "Dos iglesias guardadas con la próxima hora de misa"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre Busca Misa en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "La primera vez que la abras desde su icono, permite usar la ubicación. En «Ajustes» puedes leer cómo elige el horario.",
+        "alternativa": "Pasos para instalar Busca Misa"
+      }
+    ]
+  },
   "misas-cerca": {
     "nombre": "Misas Cerca",
     "resumen": "Encuentra iglesias católicas, consulta los horarios de misa y abre la ruta para llegar.",
@@ -966,10 +1237,10 @@
           ],
           [
             "Consulta las iglesias cercanas",
-            "La portada te indica una próxima misa cuando hay horario disponible. Puedes ordenar las iglesias por distancia o por hora y ampliar el radio con «Buscar más lejos»."
+            "La portada te indica la próxima misa cuando hay horario disponible. Puedes ordenar las iglesias por distancia o por hora, ampliar el radio con «Buscar más lejos» y verlas en «Mapa»."
           ]
         ],
-        "consejo": "Si una hora figura como «Horario por confirmar», abre la ficha para consultar la fuente o llamar a la parroquia.",
+        "consejo": "Si una hora figura como «Horario orientativo», abre la ficha para consultar la fuente o llamar a la parroquia.",
         "alternativa": "Próxima misa y lista de iglesias católicas cercanas"
       },
       {

@@ -13,6 +13,7 @@ LOGOTIPO = '/recursos/godworker.svg'
 LOGOTIPO_BIZUM = '/recursos/bizum.svg'
 ICONO_PESTANA = 'favicon.ico'
 ICONO_INICIO = 'apple-touch-icon.png'
+BIBLIOTECA = 'https://antonio-guillen-peche.github.io/FamiliasMovil/libros/'
 APPLE = 'https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios'
 GOOGLE = 'https://support.google.com/chrome/answer/9658361?hl=es&amp;co=GENIE.Platform%3DAndroid'
 VATICANO = 'https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html'
@@ -26,6 +27,7 @@ AMPLIAR = icon('M17 17l4 4M6.5 10.5h8M10.5 6.5v8M19 10.5a8.5 8.5 0 11-17 0 8.5 8
 LUPA = icon('M16.5 16.5l4.8 4.8M18.5 10.5a8 8 0 11-16 0 8 8 0 0116 0Z')
 CERRAR = icon('M5 5l14 14M19 5 5 19')
 ENLACE = icon('M10 14a5 5 0 007.5.5l3-3a5 5 0 00-7-7L12 6M14 10a5 5 0 00-7.5-.5l-3 3a5 5 0 007 7L12 18')
+FLECHA = icon('M5 12h14m-6-6 6 6-6 6', peso='2.2')
 PUNTO = '<span class="punto" aria-hidden="true">.</span>'
 VISOR = f'''<dialog id="visor" aria-label="Captura ampliada"><form method="dialog"><button autofocus aria-label="Cerrar captura" title="Cerrar">{CERRAR}</button></form>
 <div class="lienzo"></div></dialog>'''
@@ -106,10 +108,10 @@ def filas(app, actual=None, buscar=False):
             claves=[t['encabezado'], *[p for paso in t['pasos'] for p in paso], t['consejo']]
             extra=f' data-claves="{esc(" ".join(claves))}"'
         contenido.append(f'''<li{extra}><a href="/{app}/{t["ruta"]}/"{aria}><span class="num" aria-hidden="true">{i:02}</span><span>{esc(t['titulo'])}</span></a></li>''')
-    return '<ol class="lista">'+'\n'.join(contenido)+'</ol>'
+    return f'<ol class="lista" style="--filas:{(len(contenido)+1)//2}">'+'\n'.join(contenido)+'</ol>'
 
 def inicio():
-    resumen='Encuentra misa, sigue las lecturas y ten a mano la Biblia y tus oraciones.'
+    resumen='Encuentra misa, sigue las lecturas, pregunta a la Biblia y ten a mano tus oraciones.'
     numero_bizum = '687 492 272'
     bloques=[]
     for app, a in APPS.items():
@@ -122,6 +124,8 @@ def inicio():
     pagina('/','Tiempo para Dios', resumen, f'''<main id="contenido">
     <div class="intro"><h1>Tiempo <span>para Dios{PUNTO}</span></h1><p>{resumen}</p></div>
     <div class="apps">{"".join(bloques)}</div>
+    <a class="biblioteca" href="{BIBLIOTECA}" target="_blank" rel="noopener noreferrer" aria-label="Abrir la Biblioteca en otra pestaña">
+      <span><strong>Biblioteca</strong><small>Libros de oración, formación cristiana y vida en familia</small></span>{FLECHA}</a>
     <section class="apoyo" id="apoyar" aria-labelledby="titulo-apoyo">
       <div>
         <h2 id="titulo-apoyo">Apoyar las apps</h2>
@@ -150,7 +154,7 @@ def indice():
     <button type="button" id="borrar" aria-label="Borrar búsqueda" hidden>{CERRAR}</button></div>
     <div class="estado" aria-live="polite" aria-atomic="true"></div></div>
     <div id="resultados" class="grupos">{"".join(grupos)}</div>
-    <div id="vacio" hidden><h2>Sin resultados</h2><p>Prueba con «Rosario», «Aleluya» o «temporizador».</p>
+    <div id="vacio" hidden><h2>Sin resultados</h2><p>Prueba con «Rosario», «confesiones» o «temporizador».</p>
     <button type="button" class="boton">Ver todos los apartados</button></div></main>''','indice')
 
 def guia(app, a):

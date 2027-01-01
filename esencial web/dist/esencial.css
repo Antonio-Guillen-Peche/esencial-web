@@ -18,8 +18,9 @@
 .misal{--acento:#b41840; --suave:#faebf0; --ratio:60/88}
 .biblia{--acento:#6539cf; --suave:#f3eefb; --ratio:124/88}
 .oraciones{--acento:#165cb5; --suave:#e9f2ff; --ratio:80/88}
-.oracion-mental{--acento:#00735e; --suave:#e4f4ef; --ratio:36/60}
-.misas-cerca{--acento:#0b6b70; --suave:#e7f6f5; --ratio:1}
+.pregunta{--acento:#85610f; --suave:#faf1dc; --ratio:60/58}
+.oracion-mental{--acento:#1c5a60; --suave:#e6f0f2; --ratio:36/60}
+.misas-cerca,.busca-misa{--acento:#0b6b70; --suave:#e7f6f5; --ratio:1}
 *,*::before,*::after{box-sizing:border-box}
 body,h1,h2,p,figure,ol,ul,button{padding:0;margin:0}
 [hidden],.corto{display:none!important}
@@ -65,8 +66,8 @@ p{text-wrap:pretty}
 .portada .intro h1 span{white-space:nowrap}
 .portada .intro{padding-block:clamp(.9rem,3.3svh,2.6rem) clamp(2rem,5.2svh,3.65rem)}
 .portada .intro p{margin-top:clamp(.6rem,1.57svh,1rem)}
-.apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3.3vw;max-width:83.25rem;margin-inline:auto}
-.producto{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.apps{--columnas:4;--hueco:3.3vw;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(2.6rem,5.5svh,4rem) var(--hueco);max-width:76rem;margin-inline:auto}
+.producto{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;width:calc((100% - var(--hueco)*(var(--columnas) - 1))/var(--columnas))}
 .muestra{display:block;width:100%;max-width:clamp(10.3rem,calc(31svh - 3.9rem),16.6rem)}
 .pantalla{display:block;width:100%;height:auto;border-radius:8.5% / 3.93%;border:0;background:none;box-shadow:none}
 .producto h2{font-size:clamp(1rem,1.67vw,1.625rem);letter-spacing:-.046em;margin-top:clamp(1.05rem,2.16svh,1.5rem);line-height:1.2}
@@ -75,6 +76,14 @@ p{text-wrap:pretty}
 .acciones .enlace-guia,.como,.sigue,.mas-info{color:var(--acento)}
 .acciones .enlace-abrir{color:#454b55;font-weight:650}
 .divisor{background:#d9dce1;width:1px;height:.95rem;flex-shrink:0}
+.biblioteca{
+  display:flex;align-items:center;justify-content:space-between;gap:1.2rem;max-width:83.25rem;
+  margin:clamp(2.6rem,5vw,4.5rem) auto 0;padding:1.15rem 1.5rem;border-radius:1.5rem;background:#f7f1ea;color:#6b3f1f
+}
+.biblioteca strong{display:block;font-size:clamp(1.25rem,1.9vw,1.55rem);font-weight:800;letter-spacing:-.045em;line-height:1.25}
+.biblioteca small{display:block;margin-top:.15rem;color:#5d5148;font-size:1rem;line-height:1.4;text-wrap:pretty}
+.biblioteca svg{font-size:1.4rem}
+.biblioteca+.apoyo{border-top:0;margin-top:clamp(1rem,2vw,2rem)}
 .apoyo{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;
   max-width:83.25rem;margin:clamp(2rem,4vw,4rem) auto 0;padding-top:clamp(1.3rem,3vw,2rem);
@@ -105,7 +114,7 @@ p{text-wrap:pretty}
 .busqueda input::placeholder{color:#596170}
 .busqueda button{justify-content:center;min-width:2.7rem;height:2.7rem;font-size:1.18rem}
 .estado{margin-top:.45rem;min-height:1.5rem;color:var(--muted);font-size:.95rem}
-.grupos,.elegir{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(1.6rem,2.6vw,2.8rem)}
+.grupos,.elegir{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.6rem,2.6vw,2.8rem)}
 .grupos.filtrada{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));max-width:100%}
 .grupo:only-child{width:100%}
 .grupo h2,.elegir .identidad{font-size:clamp(1.16rem,1.63vw,1.55rem)}
@@ -144,11 +153,11 @@ p{text-wrap:pretty}
 .titulo-indice{margin:clamp(2rem,4.4svh,3.45rem) auto .9rem}
 .titulo-indice h2{font-size:clamp(1.625rem,2.1vw,2.1rem)}
 .presentacion .lista{
-  display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,auto);
+  display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--filas,7),auto);
   column-gap:clamp(1.5rem,2.8vw,3rem);grid-template-columns:repeat(2,minmax(0,1fr))
 }
 .presentacion .lista a{height:100%;font-size:clamp(1rem,1.22vw,1.175rem);min-height:clamp(3rem,5.6svh,3.775rem);gap:1rem}
-.presentacion .lista li:nth-child(7) a,.lista li:last-child a{border:0}
+.lista li:last-child a{border:0}
 .lectura{
   display:grid;grid-template-columns:clamp(15.6rem,18.9vw,18rem) minmax(0,1fr);
   gap:clamp(2.2rem,4.6vw,5.1rem);align-items:start;
@@ -244,7 +253,7 @@ dialog button{
   .lectura figure{align-self:start;position:sticky;top:1.4rem}
 }
 @media (max-width:62rem){
-  .apps{gap:1.75vw}
+  .apps{--hueco:1.75vw}
   .producto h2{font-size:1.015rem}
   .presentacion{display:block;max-width:49rem}
   .presentacion figure{display:none}
@@ -256,8 +265,8 @@ dialog button{
 }
 @media (max-width:54.99rem){
   :root{--pad:clamp(1.15rem,5.25vw,2.75rem)}
-  .apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.45rem 1.75rem;max-width:36rem}
-  .apoyo{max-width:36rem}
+  .apps{--columnas:2;--hueco:1.75rem;row-gap:2.45rem;max-width:36rem}
+  .apoyo,.biblioteca{max-width:36rem}
   .muestra{max-width:min(13.45rem,36vw)}
   .producto h2{font-size:clamp(1.05rem,3.4vw,1.36rem);margin-top:1rem}
   .acciones{gap:.84rem;margin-top:.1rem}
@@ -284,7 +293,7 @@ dialog button{
   .portada .intro h1{font-size:clamp(2.54rem,11.06vw,3.55rem);line-height:1.06}
   .portada .intro h1>span{display:block}
   .portada .intro p{max-width:22rem;margin-top:.95rem;font-size:1.035rem;letter-spacing:-.02em}
-  .apps{gap:1.72rem .95rem}
+  .apps{--hueco:.95rem;row-gap:1.9rem}
   .muestra{max-width:min(36.8vw,12.85rem)}
   .producto h2{margin-top:.86rem;font-size:clamp(.99rem,4vw,1.19rem);font-weight:800;letter-spacing:-.042em}
   .acciones{gap:.47rem;margin-top:0}
@@ -326,7 +335,6 @@ dialog button{
   .titulo-indice{margin:2rem 0 .58rem}
   .titulo-indice h2{font-size:1.485rem}
   .presentacion .lista{display:block}
-  .presentacion .lista li:nth-child(7) a{border-bottom:1px solid var(--regla)}
   .presentacion .lista a{font-size:1.045rem;min-height:3.15rem;gap:.92rem}
   .lectura{margin-top:.45rem}
   .lectura main{
@@ -352,7 +360,7 @@ dialog button{
   :root{--pad:4.45vw}
   .cabecera nav{gap:.83rem}
   .cabecera .boton{padding-inline:.87rem;font-size:.89rem}
-  .apps{gap:1.42rem .65rem}
+  .apps{--hueco:.65rem;row-gap:1.6rem}
   .acciones{gap:.23rem}
   .acciones a{font-size:.91rem}
   .producto h2{font-size:clamp(.89rem,4.17vw,.981rem)}
@@ -368,7 +376,7 @@ dialog button{
   .copiar{min-width:2.45rem}
 }
 @media (max-width:18.9rem){
-  .apps{grid-template-columns:1fr}
+  .apps{--columnas:1}
   .muestra{max-width:70vw}
   .producto h2{font-size:1.1rem}
   .cabecera{height:auto;flex-wrap:wrap;gap:.7rem;padding-block:.85rem}
